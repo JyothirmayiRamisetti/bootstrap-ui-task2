@@ -1,0 +1,31 @@
+{% extends "layouts/base.njk" %}
+{% set title = "Contact" %}
+
+{% block content %}
+<div class="page-surface">
+  <h2 class="text-center mb-4">Contact Us</h2>
+
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <form>
+        <div class="mb-3">
+          <label class="form-label">Name</label>
+          <input type="text" class="form-control">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Message</label>
+          <textarea class="form-control" rows="4"></textarea>
+        </div>
+
+        <button class="btn btn-primary w-100">Send</button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
