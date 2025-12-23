@@ -1,0 +1,5 @@
+node_modules/
+dist-rendered/
+.vite/
+*.log
+.DS_Store

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Use relative asset path so it works on GitHub Pages subpath -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="./index.html">UI Task</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="./index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<main class="py-5">
+  <div class="container">
+    
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div>
+        <span class="badge badge-accent mb-3">New · Sleek UI</span>
+        <h1 class="fw-bold">Design delightful interfaces with Nunjucks & Vite</h1>
+        <p class="lead">A minimal starter demonstrating template inheritance, modern bundling and a responsive, colorful UI.</p>
+
+        <div class="hero-cta mt-4">
+          <a href="./about.html" class="btn btn-cta">Get started</a>
+          <a href="./contact.html" class="btn btn-outline-primary">Contact us</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <!-- Decorative SVG blob -->
+        <svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#ff7ab6" stop-opacity="0.9"/>
+            </linearGradient>
+          </defs>
+          <rect rx="28" width="320" height="220" fill="url(#g1)" />
+          <g fill="rgba(255,255,255,0.08)">
+            <circle cx="60" cy="40" r="36"/>
+            <circle cx="260" cy="180" r="22"/>
+            <circle cx="220" cy="50" r="10"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="features row mt-5">
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 feature-card">
+          <div class="card-body">
+            <h5 class="mb-2">Reusable Templates</h5>
+            <p class="mb-0">Common layout, navbar, and footer are reused across pages for faster development.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 feature-card">
+          <div class="card-body">
+            <h5 class="mb-2">Modern Tooling</h5>
+            <p class="mb-0">Vite provides an instant dev server and blazing-fast builds for production.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 feature-card">
+          <div class="card-body">
+            <h5 class="mb-2">Accessible & Responsive</h5>
+            <p class="mb-0">Built with Bootstrap utilities and responsive patterns for mobile-first experiences.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </div>
+</main>
+
+<footer class="bg-dark text-white text-center py-4 mt-5">
+  <div class="container">
+    <p class="mb-1">© 2025 Internship Task 2 — Built with Nunjucks & Vite</p>
+    <div class="d-flex justify-content-center gap-3 mt-2">
+      <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+      <a href="#" class="text-white"><i class="bi bi-github"></i></a>
+      <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
